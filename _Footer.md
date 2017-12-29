@@ -1,0 +1,1 @@
+Need further support? Please find us on Discord <a href="https://discord.gg/E4bt3HU">![Foo](https://vgy.me/4suW3K.png)</a>
